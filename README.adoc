@@ -1,6 +1,6 @@
 == pkl-go-examples
 
-Ready-go-to examples that demonstrate using Pkl with Go applications.
+Ready-to-go examples that demonstrate using Pkl with Go applications.
 
 * link:./simple[Simple Example] illustrates a basic web service that uses Pkl to drive configuration.
 * link:./buildtimeeval[Build Time Evaluation Example] is similar to the simple example but moves Pkl evaluation from run time to build time.
